@@ -1,0 +1,296 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000012C00000100000001 /* SesshApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000012C00000100000001 /* SesshApp.swift */; };
+		A10000022C00000100000001 /* AgentController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000022C00000100000001 /* AgentController.swift */; };
+		A10000032C00000100000001 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000032C00000100000001 /* MenuBarView.swift */; };
+		A10000042C00000100000001 /* SesshCore in Frameworks */ = {isa = PBXBuildFile; productRef = A70000012C00000100000001 /* SesshCore */; };
+		A10000052C00000100000001 /* SesshSecurity in Frameworks */ = {isa = PBXBuildFile; productRef = A70000022C00000100000001 /* SesshSecurity */; };
+		A10000062C00000100000001 /* SesshAgent in Frameworks */ = {isa = PBXBuildFile; productRef = A70000032C00000100000001 /* SesshAgent */; };
+		A10000072C00000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000072C00000100000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000012C00000100000001 /* SesshApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SesshApp.swift; sourceTree = "<group>"; };
+		A20000022C00000100000001 /* AgentController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentController.swift; sourceTree = "<group>"; };
+		A20000032C00000100000001 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		A20000042C00000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000052C00000100000001 /* Sessh.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Sessh.entitlements; sourceTree = "<group>"; };
+		A20000062C00000100000001 /* SEssh.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SEssh.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000072C00000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000012C00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000042C00000100000001 /* SesshCore in Frameworks */,
+				A10000052C00000100000001 /* SesshSecurity in Frameworks */,
+				A10000062C00000100000001 /* SesshAgent in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000012C00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000022C00000100000001 /* SesshApp */,
+				A40000032C00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000022C00000100000001 /* SesshApp */ = {
+			isa = PBXGroup;
+			children = (
+				A20000012C00000100000001 /* SesshApp.swift */,
+				A20000022C00000100000001 /* AgentController.swift */,
+				A20000032C00000100000001 /* MenuBarView.swift */,
+				A20000042C00000100000001 /* Info.plist */,
+				A20000052C00000100000001 /* Sessh.entitlements */,
+				A20000072C00000100000001 /* Assets.xcassets */,
+			);
+			path = SesshApp;
+			sourceTree = "<group>";
+		};
+		A40000032C00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000062C00000100000001 /* SEssh.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000012C00000100000001 /* SEssh */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000022C00000100000001 /* Build configuration list for PBXNativeTarget "SEssh" */;
+			buildPhases = (
+				A30000022C00000100000001 /* Sources */,
+				A30000012C00000100000001 /* Frameworks */,
+				A30000032C00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SEssh;
+			packageProductDependencies = (
+				A70000012C00000100000001 /* SesshCore */,
+				A70000022C00000100000001 /* SesshSecurity */,
+				A70000032C00000100000001 /* SesshAgent */,
+			);
+			productName = SEssh;
+			productReference = A20000062C00000100000001 /* SEssh.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A60000012C00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A50000012C00000100000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A80000012C00000100000001 /* Build configuration list for PBXProject "Sessh" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000012C00000100000001;
+			packageReferences = (
+				A70000002C00000100000001 /* XCLocalSwiftPackageReference "Packages/SesshKit" */,
+			);
+			productRefGroup = A40000032C00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000012C00000100000001 /* SEssh */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A30000032C00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000072C00000100000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A30000022C00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000012C00000100000001 /* SesshApp.swift in Sources */,
+				A10000022C00000100000001 /* AgentController.swift in Sources */,
+				A10000032C00000100000001 /* MenuBarView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A90000012C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A90000022C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A90000032C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SesshApp/Sessh.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 39T5MZBZ99;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SesshApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.freedombit.sessh;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		A90000042C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SesshApp/Sessh.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 39T5MZBZ99;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SesshApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.freedombit.sessh;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000012C00000100000001 /* Build configuration list for PBXProject "Sessh" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90000012C00000100000001 /* Debug */,
+				A90000022C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000022C00000100000001 /* Build configuration list for PBXNativeTarget "SEssh" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90000032C00000100000001 /* Debug */,
+				A90000042C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A70000002C00000100000001 /* XCLocalSwiftPackageReference "Packages/SesshKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/SesshKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A70000012C00000100000001 /* SesshCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A70000002C00000100000001 /* XCLocalSwiftPackageReference "Packages/SesshKit" */;
+			productName = SesshCore;
+		};
+		A70000022C00000100000001 /* SesshSecurity */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A70000002C00000100000001 /* XCLocalSwiftPackageReference "Packages/SesshKit" */;
+			productName = SesshSecurity;
+		};
+		A70000032C00000100000001 /* SesshAgent */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A70000002C00000100000001 /* XCLocalSwiftPackageReference "Packages/SesshKit" */;
+			productName = SesshAgent;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A60000012C00000100000001 /* Project object */;
+}
